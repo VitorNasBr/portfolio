@@ -47,7 +47,17 @@ export default function Certificates() {
                   {cert.items.map((item) => (
                     <div key={item.name} className="cert-row">
                       <span className="cert-name">{item.name}</span>
-                      <span className="cert-date">{item.source}</span>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
+                        <span className="cert-date">{item.date}</span>
+                        <a
+                          href={item.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="cert-link"
+                        >
+                          Ver →
+                        </a>
+                      </div>
                     </div>
                   ))}
                 </div>
