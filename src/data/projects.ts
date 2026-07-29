@@ -13,7 +13,7 @@ const projects: Project[] = [
     kind: 'Produto em produção',
     description:
       'Plataforma de planejamento e gestão de capacidade operacional para o setor de Call Center. Atuação em backend, frontend e gestão do projeto.',
-    stack: 'C# · ASP.NET Core · Entity Framework Core · MySQL',
+    stack: 'C# · ASP.NET Core · Entity Framework Core · MySQL · Next.js · Tailwind CSS',
     link: 'https://gausscapacityplanning.com/',
     linkLabel: 'gausscapacityplanning.com →',
   },
@@ -34,24 +34,6 @@ const projects: Project[] = [
     stack: 'Next.js · Tailwind CSS',
     link: 'https://www.nexusaa.com.br/',
     linkLabel: 'nexusaa.com.br →',
-  },
-  {
-    name: 'API de gerenciamento de tarefas',
-    kind: 'Estudo aplicado',
-    description:
-      'API RESTful em C# estruturada em camadas — apresentação, aplicação e comunicação — separando responsabilidades de forma explícita.',
-    stack: 'C# · ASP.NET Core',
-    link: 'https://github.com/VitorNasBr',
-    linkLabel: 'Ver no GitHub →',
-  },
-  {
-    name: 'Next.js App Router com testes E2E',
-    kind: 'Estudo aplicado',
-    description:
-      'Aplicação explorando App Router, Server e Client Components e Tailwind CSS, com testes end-to-end via Cypress.',
-    stack: 'Next.js · Cypress · Tailwind CSS',
-    link: 'https://github.com/VitorNasBr',
-    linkLabel: 'Ver no GitHub →',
   },
 ];
 

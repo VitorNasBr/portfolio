@@ -9,7 +9,7 @@ export default function Contact() {
           Vamos construir o próximo <span className="hl">sistema</span> juntos?
         </h2>
         <p className="contact-sub">
-          Se você tem um sistema para construir ou um problema de dados para resolver, me chame.
+          Se você tem um sistema para construir ou um problema para resolver, me chame.
         </p>
         <div
           style={{ marginTop: '36px', display: 'flex', gap: '16px', justifyContent: 'center' }}
