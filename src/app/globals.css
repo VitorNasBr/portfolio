@@ -73,6 +73,7 @@ a { color: inherit; }
 .header-actions { display: flex; align-items: center; gap: 28px; }
 .brand { font-family: var(--_serif), Georgia, serif; font-size: 18px; font-weight: 500; }
 .brand .dot { color: var(--accent); }
+.toplinks { display: flex; gap: 24px; }
 .toplinks a { text-decoration: none; font-size: 13.5px; color: var(--ink-soft); transition: color 0.15s ease; }
 .toplinks a:hover { color: var(--accent); }
 
@@ -209,8 +210,9 @@ section { padding: 64px 0; border-top: 1px solid var(--line); }
 .project:hover { transform: translateX(6px); }
 .project-name { font-size: 19px; font-weight: 500; color: var(--ink); }
 .project-kind { font-size: 12.5px; color: var(--accent); background: var(--accent-bg); padding: 4px 12px; border-radius: 20px; white-space: nowrap; }
+.project-top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .project-desc { font-size: 15px; color: var(--ink-soft); margin-top: 12px; max-width: 600px; line-height: 1.7; }
-.project-foot { flex-wrap: wrap; row-gap: 8px; }
+.project-foot { margin-top: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; row-gap: 8px; }
 .project-stack { font-size: 13px; color: var(--ink-faint); }
 .project-link { font-size: 13.5px; font-weight: 500; color: var(--accent); text-decoration: none; }
 .project-link:hover { text-decoration: underline; }

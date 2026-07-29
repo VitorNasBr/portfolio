@@ -10,7 +10,7 @@ export default function Header() {
           {profile.name}<span className="dot">.</span>
         </div>
         <div className="header-actions">
-          <nav className="toplinks" style={{ display: 'flex', gap: '24px' }}>
+          <nav className="toplinks">
             <a href="#projetos">Projetos</a>
             <a href="#experiencia">Experiência</a>
             <a href="#certificados">Certificados</a>

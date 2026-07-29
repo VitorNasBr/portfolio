@@ -13,18 +13,12 @@ export default function Projects() {
         </div>
         {projects.map((project) => (
           <div key={project.name} className="project">
-            <div
-              className="project-top"
-              style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: '16px' }}
-            >
+            <div className="project-top">
               <div className="project-name">{project.name}</div>
               <div className="project-kind">{project.kind}</div>
             </div>
             <p className="project-desc">{project.description}</p>
-            <div
-              className="project-foot"
-              style={{ marginTop: '16px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}
-            >
+            <div className="project-foot">
               <div className="project-stack">{project.stack}</div>
               <a
                 href={project.link}
