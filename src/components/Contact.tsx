@@ -11,9 +11,7 @@ export default function Contact() {
         <p className="contact-sub">
           Se você tem um sistema para construir ou um problema para resolver, me chame.
         </p>
-        <div
-          style={{ marginTop: '36px', display: 'flex', gap: '16px', justifyContent: 'center' }}
-        >
+        <div className="contact-cta">
           <a
             href={profile.linkedin}
             target="_blank"

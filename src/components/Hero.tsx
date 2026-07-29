@@ -19,14 +19,7 @@ export default function Hero() {
           <p className="hero-body">{profile.body}</p>
         </Reveal>
         <Reveal delay={0.24}>
-          <div
-            style={{
-              marginTop: '36px',
-              display: 'flex',
-              gap: '16px',
-              alignItems: 'center',
-            }}
-          >
+          <div className="hero-cta">
             <a href="#projetos" className="btn btn-solid">Ver projetos</a>
             <a href="#contato" className="btn btn-line">Falar comigo</a>
           </div>
