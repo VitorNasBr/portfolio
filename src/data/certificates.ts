@@ -7,7 +7,7 @@ const certificates: CertTrack[] = [
     count: 11,
     items: [
       { name: 'Fundamentos de C#', source: 'Rocketseat', date: '07 de maio de 2024', link: 'https://app.rocketseat.com.br/certificates/d10d1bc5-6ae6-454e-8869-8204605adefd' },
-      { name: 'Fundamentos do .NET', source: 'Rocketseat', date: '07 de maio de2024', link: 'https://app.rocketseat.com.br/certificates/9cd5acf1-7fe9-4787-a762-154e6b48f5b5' },
+      { name: 'Fundamentos do .NET', source: 'Rocketseat', date: '07 de maio de 2024', link: 'https://app.rocketseat.com.br/certificates/9cd5acf1-7fe9-4787-a762-154e6b48f5b5' },
       { name: 'C# parte 1: primeiros passos', source: 'Alura', date: '01 de maio de 2021', link: 'https://cursos.alura.com.br/certificate/d6f11f19-959d-4919-99c2-6bd914cdad7e?lang=pt_BR' },
       { name: 'C# parte 2: Entendendo a Orientação a Objetos', source: 'Alura', date: '01 de maio de 2021', link: 'https://cursos.alura.com.br/certificate/e84e2f9f-451e-4488-890a-da9b23c50f64?lang=pt_BR' },
       { name: 'C# parte 3: entendendo herança e interface', source: 'Alura', date: '02 de maio de 2021', link: 'https://cursos.alura.com.br/certificate/0d10f131-7f3c-40b6-837f-4b5f42796b4c?lang=pt_BR' },
